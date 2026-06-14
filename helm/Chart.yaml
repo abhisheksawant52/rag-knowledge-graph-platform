@@ -1,0 +1,3 @@
+apiVersion: v2
+name: rag-knowledge-graph-platform
+version: 0.1.0
