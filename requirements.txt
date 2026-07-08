@@ -1,5 +1,7 @@
-
-fastapi
-uvicorn
-neo4j
-langchain
+fastapi>=0.111
+uvicorn[standard]>=0.30
+pydantic>=2.7
+pydantic-settings>=2.3
+neo4j>=5.20
+openai>=1.30
+numpy>=1.26
